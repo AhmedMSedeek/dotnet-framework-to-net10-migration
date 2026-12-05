@@ -21,6 +21,8 @@ dotnet run --project src/eShopLegacyMVC
 ```
 Uses SQL Server LocalDB by default (`appsettings.json`). Set `UseMockData=true` to run without a database.
 
+Verified 2026-12-05: all 25 tests pass with .NET SDK 10.0.404 (`global.json` pins the .NET 10 SDK) and with SDK 11.0.100.
+
 ## Compare with the original
 ```bash
 git diff before -- src/
